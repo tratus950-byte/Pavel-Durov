@@ -1,0 +1,12 @@
+import telebot
+import os
+
+TOKEN = os.getenv("TOKEN")
+
+bot = telebot.TeleBot(8570555179:AAFUO7FU81fS_LKj2jVAIQfLXgUISM2r13I)
+
+@bot.message_handler(commands=['start'])
+def start(message):
+    bot.send_message(message.chat.id, "Бот працює 🚀")
+
+bot.infinity_polling()
